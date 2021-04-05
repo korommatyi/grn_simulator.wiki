@@ -31,4 +31,6 @@ name: quantity
 Here "name" is the name of the compound, and "quantity" is the initial quantity of this compound.
 
 ## Results file
-TODO
+The results file is created in CSV format, with each row containing the following information:
+* time stamp
+* quantity of each molecule in the system; the ordering of molecules is the same as in the initial state file
