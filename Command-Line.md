@@ -23,12 +23,12 @@ reactions:
 ```
 
 ## Initial state file
-This is a text file that contains one line per compound; each line is formatted in the following way:
+This is a text file that contains one line per molecule; each line is formatted in the following way:
 ```
 name: quantity
 ```
 
-Here "name" is the name of the compound, and "quantity" is the initial quantity of this compound.
+Here "name" is the name of the molecule, and "quantity" is the initial quantity of this molecule.
 
 ## Results file
 The results file is created in CSV format, with each row containing the following information:
