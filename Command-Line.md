@@ -8,34 +8,18 @@ The program expects or accepts the following parameters:
 # File format
 
 ## Reactions file
-The reactions file is a json file with the following content:
+The reactions file is a yaml file with the following content:
 ```
-{
-  "reactions" :
-  [
-    {
-      "reaction_parameter": 0.2,
-      "inputs":
-        [
-          {
-            "name": "H2",
-            "quantity": 2
-          },
-          {
-            "name": "O2",
-            "quantity": 1
-          }
-        ],
-      "outputs":
-        [
-          {
-            "name": "H2O",
-            "quantity": 2
-          }
-        ]
-    }
-  ]
-}
+reactions:
+  - reaction_parameter: 0.2
+    inputs:
+      - name: H2
+        quantity: 2
+      - name: O2
+        quantity: 1
+    outputs:
+      - name: H2O
+        quantity: 2
 ```
 
 ## Initial state file
